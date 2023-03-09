@@ -1,6 +1,6 @@
 ## Virtual Device
 
-For testing a developing IoT infrastructure.
+For testing and developing IoT infrastructure.
 
 ## TODO 
 
