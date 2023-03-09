@@ -9,3 +9,4 @@ For testing and developing IoT infrastructure.
  - [ ] TLS support
  - [ ] Logger
  - [ ] Line protocol parsing 
+ - [ ] CI
