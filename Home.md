@@ -10,3 +10,4 @@ For testing and developing IoT infrastructure.
  - [ ] Logger
  - [ ] Line protocol parsing 
  - [ ] CI
+ - [ ] Dockerize
