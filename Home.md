@@ -7,9 +7,9 @@ For testing and developing IoT infrastructure.
  - [x] Simple authentication for blocking client
  - [ ] Simple authentication for other clients
  - [ ] TLS support
- - [ ] Logger
+ - [x] Logger
  - [ ] Line protocol parsing 
- - [ ] CI
+ - [x] CI
  - [ ] Dockerize
 
 ## Examples
